@@ -57,4 +57,4 @@ public class Bootstrap : MonoBehaviour, IAppProvider {
     }
 }
 ```
-##### It's all! ReUI is ready to use. Next: [[Create simple UI|Simple-UI]]
+##### It's all! ReUI is ready to use. Next: [[Create UI|Create-very-first-UI]]
