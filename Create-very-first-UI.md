@@ -15,7 +15,7 @@ Create file `SimpleUI.xml` inside `Resources` folder somewhere inside your proje
 
 #### 2. Show UI on start
 Since we have some UI to push in UIPool we're ready to do that. Let's change out `Bootstrap` a little bit to show `SimpleUI` at start of application:
-```
+```cs
 private void Start()
 {
     // create instance of rentitas application
