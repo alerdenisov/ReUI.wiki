@@ -38,11 +38,31 @@ Change our declaration to:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Root>
-  <Text Anchor="MiddleStretch" Pivot="TopBottom" Alignment="MiddleCenter" FontSize="32" Size="0, 40">
+  <Text Anchor="MiddleStretch" Pivot="TopBottom" Alignment="MiddleCenter" FontSize="32" Size="0, 50">
     HELLO WORLD
   </Text>
-  <Text Anchor="MiddleStretch" Pivot="TopCenter" Alignment="MiddleCenter" FontSize="18" Position="0, -5" Size="0, 40">
-    @ REUI
+  <Text Anchor="MiddleStretch" Pivot="TopCenter" Alignment="MiddleCenter" FontSize="18" Size="0, 25">
+    @ ReUI and Rentitas
   </Text>
 </Root> 
 ```
+![](https://raw.githubusercontent.com/alerdenisov/ReUI/master/Resources/wiki-03.png)
+
+Not so excited yet.. 
+
+#### 5. Change font 
+Let's make HELLO WORLD string so much better with custom bold and light fonts? Add `Resource="proxima-black"` and `Resource="source-sans"` as attributes (get proper resource from zip)
+```
+<?xml version="1.0" encoding="utf-8" ?>
+<Root>
+  <Text Anchor="MiddleStretch" Pivot="TopBottom" Alignment="MiddleCenter" FontSize="32" Size="0, 50" Resource="bowlby">
+    HELLO WORLD
+  </Text>
+  <Text Anchor="MiddleStretch" Pivot="TopCenter" Alignment="MiddleCenter" FontSize="18" Size="0, 25" Resource="source-sans">
+    @ ReUI and Rentitas
+  </Text>
+</Root> 
+```
+![](https://raw.githubusercontent.com/alerdenisov/ReUI/master/Resources/wiki-04.png)
+
+##### Much better! Next: [[Nested UI|Creating-nested-UIs]]
