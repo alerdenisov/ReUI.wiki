@@ -1,6 +1,7 @@
 # ReUI wiki!
 ## Getting started
-- [[Tutorials|tutorials]]
+- [[How to install ReUI|Install-ReUI-and-first-steps]]
+- [[Overview|Overview]]
 
 ## Content
 - [[API Reference|api-reference]]
