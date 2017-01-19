@@ -28,3 +28,21 @@ private void Start()
     _uiPool.CreateEmbed("SimpleUI");
 }
 ```
+
+#### 3. Play and cry
+Start playing mode at Unity and realize how ugly our UI
+![](https://raw.githubusercontent.com/alerdenisov/ReUI/master/Resources/wiki-02.png)
+
+#### 4. Stylize our label
+Change our declaration to:
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Root>
+  <Text Anchor="MiddleStretch" Pivot="TopBottom" Alignment="MiddleCenter" FontSize="32" Size="0, 40">
+    HELLO WORLD
+  </Text>
+  <Text Anchor="MiddleStretch" Pivot="TopCenter" Alignment="MiddleCenter" FontSize="18" Position="0, -5" Size="0, 40">
+    @ REUI
+  </Text>
+</Root> 
+```
