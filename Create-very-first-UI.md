@@ -45,7 +45,7 @@ Change our declaration to:
     @ ReUI and Rentitas
   </Text>
 </Root> 
-```xml
+```
 ![](https://raw.githubusercontent.com/alerdenisov/ReUI/master/Resources/wiki-03.png)
 
 Not so excited yet.. 
