@@ -1,4 +1,6 @@
-# Create very first UI
+##### Prev: [[Install ReUI|Install-ReUI-and-first-steps]]
+
+## Create your first UI with ReUI
 
 To understand how ReUI works let's create simplest UI and going deeper. ReUI will request any xmls from `IContentProvider`, if you're using `ContentResourcesProvider` from `ReUI.Integration` create your UIs inside Resources folder to allow provider find them.
 
