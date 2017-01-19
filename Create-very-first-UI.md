@@ -2,13 +2,29 @@
 
 ## Create your first UI with ReUI
 
-To understand how ReUI works let's create simplest UI and going deeper. ReUI will request any xmls from `IContentProvider`, if you're using `ContentResourcesProvider` from `ReUI.Integration` create your UIs inside Resources folder to allow provider find them.
+To understand how ReUI works let's create simplest UI and going deeper. ReUI will request any xmls from `IContentProvider`, while we're using `ContentResourcesProvider` from `ReUI.Integration` we must create our UIs inside Resources folder to allow provider find them.
 
 #### 1. Create XML declaration
 Create file `SimpleUI.xml` inside `Resources` folder somewhere inside your project and fill it with:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
-<Root Name="Simple UI Root">
-  <Text Size="200, 100">Hello world</Text>
-</Root> 
+<Root>
+  <Text Size="250, 100">Hello world from ReUI</Text>
+</Root>
+```
+
+#### 2. Show UI on start
+Since we have some UI to push in UIPool we're ready to do that. Let's change out `Bootstrap` a little bit to show `SimpleUI` at start of application:
+```
+private void Start()
+{
+    // create instance of rentitas application
+    _application = new SampleApplication(
+        new SimpleViewProvider(),
+        new ContentResourcesProvider(),
+        new XLuaProvider());
+
+    var _uiPool = _application.Pools.Get<IUIPool>();
+    _uiPool.CreateEmbed("SimpleUI");
+}
 ```
