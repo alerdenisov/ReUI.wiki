@@ -166,4 +166,4 @@ Blah.. a lot of them. But what are you want? Here is game development. Sure noth
 
 ![](https://raw.githubusercontent.com/alerdenisov/ReUI/master/Resources/wiki-08.png)
 
-##### There we go! Proper icons, amount and next is [[loop items and inject child hierarchy|Complex UI (part 2)]]
+##### There we go! Proper icons, amount and next is [[loop items|Complex UI (part 2)]]
