@@ -1,4 +1,4 @@
-#### Prev: [[Simple UI|Create-very-first-UI]]
+##### Prev: [[Simple UI|Create-very-first-UI]]
 
 # How to make complex UI with ReUI
 
