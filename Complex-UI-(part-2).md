@@ -53,6 +53,7 @@ Imagine we're already passed as a props to `ItemShelf` some data and ready to se
 </Root>
 ```
 ![](https://raw.githubusercontent.com/alerdenisov/ReUI/master/Resources/wiki-09.png)
+
 It's not ready, but it should work. Here is huge room of imrovements, but we will test it right now. Go to `InGame.xml` and call it with some collection:
 
 ```xml
