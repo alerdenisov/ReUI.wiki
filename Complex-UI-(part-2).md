@@ -1,3 +1,5 @@
+##### Prev: [[Complex UI (part 1)|Complex UI (part 1)]]
+
 # How to make complex UI with ReUI (part 2)
 
 After part one we have nice looking item slots, but do you remember about not repeat yourself? What are you thinking about five lines of `<ItemSlot />`? I found it not great and think we're ready to use `<Loop />` tag to itterate collection of items.
