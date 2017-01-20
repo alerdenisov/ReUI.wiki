@@ -76,4 +76,4 @@ Let's make HELLO WORLD string so much better with custom bold and light fonts? A
 ```
 ![](https://raw.githubusercontent.com/alerdenisov/ReUI/master/Resources/wiki-04.png)
 
-##### Much better! Next: [[Nested UI|Creating-nested-UIs]]
+##### Much better! Next: [[Complex UI|Complex UI and reuse components]]
