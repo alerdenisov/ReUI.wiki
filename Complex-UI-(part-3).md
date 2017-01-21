@@ -34,6 +34,7 @@ What exactly `<Hierarchy />` to do? Pretty oblivious! Put injected hierarchy ins
 As expected it shows panel with text as we declared and sure `<Children />` hierarchy can be more complex than just text. I putted our shelfs inside panel to make paperdoll ([gist](https://gist.github.com/alerdenisov/e1eb936f2ba3a0628d3a38adf29afa42)):
 
 ![](https://raw.githubusercontent.com/alerdenisov/ReUI/master/Resources/wiki-12.png)
+
 Looks pretty same as first screen already! Time to interact with items.
 
 #### Pointer Events 
